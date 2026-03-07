@@ -1,0 +1,57 @@
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.calculator{
+    display:flex;
+    flex-direction: column;
+    height: 390px;
+    width: 295px;
+    background-color: aquamarine;
+}
+.calcBody{
+    display:flex;
+    flex-direction: row;
+    padding-top: 50px;
+    height: 261px;
+}
+.numbers{
+    display:flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    gap:5px;
+    padding-left: 5px;
+}
+.operators{
+    display:flex;
+    flex-direction: column;
+    gap:5px;
+    padding-right: 5px;
+}
+.display{
+    height: 50px;
+    background-color: red;
+    text-align: start;
+}
+.displayText{
+    padding: 15px 50px;
+    font-size: 20px;
+}
+.number{
+    width: 75px;
+    height: 45px;
+}
+.operator{
+    height: 45px;
+    width: 45px;
+}
+.clear{
+    width: 75px;
+    height: 45px;
+}
+.decimal{
+    width: 75px;
+    height: 45px;
+}
